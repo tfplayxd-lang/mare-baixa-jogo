@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#1b2430" />
+    <title>Maré Baixa</title>
+    <script type="module" crossorigin src="./assets/index-CqMnyZdL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CRNonrwq.css">
+  </head>
+  <body>
+    <div id="view"></div>
+    <div id="hud" hidden>
+      <div id="clock">09:40</div>
+      <div id="top-right">
+        <div id="money">R$ 200</div>
+        <div id="stars" aria-label="procurado"></div>
+        <div id="shells">Conchas 0/10</div>
+      </div>
+      <div id="mission"></div>
+      <div id="toast"></div>
+      <canvas id="minimap" width="160" height="160"></canvas>
+      <div id="hint"></div>
+      <div id="health" hidden><div id="health-fill"></div></div>
+      <button id="btn-debug" type="button">Debug</button>
+      <button id="btn-credits" type="button">Créditos</button>
+      <div id="fps" hidden></div>
+      <div id="stick" aria-label="Joystick">
+        <div id="knob"></div>
+      </div>
+      <div id="buttons">
+        <button id="btn-use" type="button">Usar</button>
+        <button id="btn-punch" type="button">Socar</button>
+        <button id="btn-accel" type="button">Correr</button>
+        <button id="btn-brake" type="button">Freio</button>
+      </div>
+    </div>
+    <div id="loading">
+      <div class="panel">
+        <h1>MARÉ BAIXA</h1>
+        <p id="load-label">Carregando a ilha…</p>
+        <div class="bar"><div id="load-fill"></div></div>
+      </div>
+    </div>
+    <div id="menu" hidden>
+      <div class="panel">
+        <h1>MARÉ BAIXA</h1>
+        <p class="sub">Uma cidade pixelada para jogar no celular.</p>
+        <button id="btn-play" type="button">Jogar</button>
+        <button id="btn-menu-credits" type="button">Créditos</button>
+        <ul class="help">
+          <li>Joystick à esquerda: andar e dirigir.</li>
+          <li>Correr / Acelerar, Freio, Usar (entrar no carro), Socar.</li>
+          <li>Roubar carro ou bater em alguém na frente da polícia aumenta as estrelas.</li>
+          <li>Pegue conchas e entregue o pedido da lanchonete no cais.</li>
+        </ul>
+      </div>
+    </div>
+    <div id="credits" hidden>
+      <div class="panel credits-panel">
+        <h1>Créditos</h1>
+        <div id="credits-body"></div>
+        <button id="btn-credits-close" type="button">Voltar</button>
+      </div>
+    </div>
+  </body>
+</html>
